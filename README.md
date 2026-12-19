@@ -1,3 +1,3 @@
-![Uvuxe · Ingeniería de software](uvuxe.gif)
+# Quat Linux
 
-**Diseño, código y precisión.**
+Un escritorio Linux propio y un instalador que adapta la configuración inicial al equipo.
