@@ -1,4 +1,4 @@
-# Kodal Linux
+# Kadell Linux
 
 ![Portada de Kodal Linux ondeando como tela al viento](./portada-viento.gif)
 
